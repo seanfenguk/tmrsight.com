@@ -564,6 +564,17 @@ nav a:hover::after { width: 100%; left: 0; }
   color: var(--ink);
   line-height: 1.5;
 }
+.contact-box strong a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.contact-box strong a:hover {
+  color: var(--cognac);
+  border-bottom-color: var(--cognac);
+}
 .contact-box em {
   font-style: normal;
   color: var(--muted);
